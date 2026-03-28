@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#hero">
+        <span class="brand-mark"></span>
+        <span>Nova Studio</span>
+      </a>
+      <nav class="nav" id="siteNav">
+        <a href="#work">Work</a>
+        <a href="#metrics">Impact</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="siteNav">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero reveal" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Creative technology / Design / Motion</p>
+          <h1>動きで魅せる、<br>次世代のWeb体験。</h1>
+          <p class="hero-text">
+            Nova Studioは、洗練されたビジュアルと直感的なインタラクションを組み合わせて、
+            見るだけで終わらないブランドサイトをつくります。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">プロジェクトを相談する</a>
+            <button class="btn btn-secondary" id="previewToggle">デモ演出を切り替える</button>
+          </div>
+        </div>
+
+        <div class="hero-card" id="tiltCard">
+          <div class="grid-lines"></div>
+          <div class="card-orb"></div>
+          <div class="card-content">
+            <p>Featured Launch</p>
+            <h2>Solaris Interface</h2>
+            <ul>
+              <li>Immersive motion system</li>
+              <li>Realtime experience cues</li>
+              <li>Responsive storytelling layout</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="showcase reveal" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>プロダクトもブランドも、印象に残る体験へ。</h2>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-chip is-active" data-filter="all">All</button>
+          <button class="filter-chip" data-filter="branding">Branding</button>
+          <button class="filter-chip" data-filter="web">Web</button>
+          <button class="filter-chip" data-filter="motion">Motion</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="branding">
+            <span class="project-tag">Branding</span>
+            <h3>Lume Cosmetics</h3>
+            <p>柔らかい光表現と大胆な余白で、プレミアム感のある新規ブランドサイトを設計。</p>
+          </article>
+          <article class="project-card reveal" data-category="web">
+            <span class="project-tag">Web</span>
+            <h3>Pulse Analytics</h3>
+            <p>複雑なデータを軽やかに見せるダッシュボードUIとマイクロアニメーションを構築。</p>
+          </article>
+          <article class="project-card reveal" data-category="motion">
+            <span class="project-tag">Motion</span>
+            <h3>Orbit Festival</h3>
+            <p>イベントサイト全体に立体感のあるトランジションとスクロール演出を実装。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="metrics reveal" id="metrics">
+        <div class="section-heading">
+          <p class="eyebrow">Results</p>
+          <h2>数字でも、手触りでも、ちゃんと強い。</h2>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <strong class="metric-number" data-target="128">0</strong>
+            <span>Projects launched</span>
+          </div>
+          <div class="metric-card">
+            <strong class="metric-number" data-target="94">0</strong>
+            <span>Client satisfaction</span>
+          </div>
+          <div class="metric-card">
+            <strong class="metric-number" data-target="3.4">0</strong>
+            <span>Avg. engagement lift</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact reveal" id="contact">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Start something bold</p>
+            <h2>Webサイトを、ただの情報置き場で終わらせない。</h2>
+          </div>
+          <form class="contact-form">
+            <label>
+              Name
+              <input type="text" placeholder="Your name">
+            </label>
+            <label>
+              Email
+              <input type="email" placeholder="hello@example.com">
+            </label>
+            <label>
+              Project
+              <textarea rows="4" placeholder="どんなサイトを作りたいですか？"></textarea>
+            </label>
+            <button type="button" class="btn btn-primary">Send request</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
